@@ -1,0 +1,17 @@
+Tutupan lahan KIPP v7 (17 Des 2026), revisi kelas TUBUH AIR dari v6
+Kode: 1 Vegetasi, 2 Tubuh air, 3 Lahan terbuka, 4 Lahan terbangun (bangunan), 5 Jalan OSM (bagian dari lahan terbangun)
+Luas (ha, dari poligon): Vegetasi 252,3 | Air 12,4 | Terbuka 211,9 | Terbangun 93,8 (bangunan 39,9 + jalan 53,9)
+Perubahan dari v6 (Vegetasi 255,6 | Air 7,9 | Terbuka 213,1):
+- Masalah: aturan air v5/v6 butuh air kebiruan dan halus, sehingga kolam/embung hijau berlumut
+  (mis. lobus utara Embung MBH, kolam dekat Plaza Seremoni) dan air cokelat keruh terbaca vegetasi/lahan terbuka.
+- v7: benih air = air v6 + piksel di dalam poligon air OSM yang permukaannya datar & rendah
+  + komponen sangat datar & halus >= 300 m2 + komponen datar di cekungan bersaturasi tinggi >= 300 m2.
+  Benih ditumbuhkan ke piksel tetangga yang datar (simpangan DTM kecil), rendah (nDSM < 1 m) dan warnanya cocok
+  (hijau pucat / keruh), lalu dirapikan dan tepinya dilebarkan 4 px ke pita pinggir yang datar (bukan pohon).
+- Kelas bangunan & jalan tidak diubah. Air bertambah ~4,5 ha (3,3 ha dari vegetasi, 1,2 ha dari lahan terbuka).
+Urutan: python fitur.py ; python osm_air.py osm_air_kipp.json ;
+        python tutupan_v7.py k6.npy f.npz osm_air.npy k7.npy ; python vektor.py k7.npy tutupan_lahan_v7.geojson ;
+        python buat_tile_tutupan.py --geojson tutupan_lahan_v7.geojson --out tutupan_tiles --aoi aoi.geojson --luas luas7.json
+Atribusi WAJIB: Data jalan & poligon air (c) OpenStreetMap contributors, lisensi ODbL
+Catatan: klasifikasi berbasis aturan, BELUM diuji akurasinya (perlu titik sampel + confusion matrix).
+Diperiksa visual pada ~13 kolam/embung; kanal sempit yang keruh masih bisa terdeteksi sebagian saja.
