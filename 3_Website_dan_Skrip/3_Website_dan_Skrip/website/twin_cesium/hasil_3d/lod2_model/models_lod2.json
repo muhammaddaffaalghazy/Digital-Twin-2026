@@ -1,0 +1,921 @@
+[
+ {
+  "id": "M01-01",
+  "model": "M01",
+  "nama": "Kantor Otorita Nusantara",
+  "jenis": "Pemerintahan",
+  "file": "hasil_3d/lod2_model/kantor_ikn.glb",
+  "sumber": "model SketchUp \"Kantor IKN.glb\"",
+  "lon": 116.7097924,
+  "lat": -0.9746048,
+  "dasar": 27.85,
+  "dtm_pusat": 32.16,
+  "tinggi": 34.5,
+  "rotasi": 136.1,
+  "iou": 0.66,
+  "ganti": [
+   "B005",
+   "B026"
+  ]
+ },
+ {
+  "id": "M02-01",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_01.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7079453,
+  "lat": -0.9684377,
+  "dasar": 28.66,
+  "dtm_pusat": 32.53,
+  "tinggi": 46.3,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B195"
+  ]
+ },
+ {
+  "id": "M02-02",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_02.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7078735,
+  "lat": -0.9676364,
+  "dasar": 30.82,
+  "dtm_pusat": 34.31,
+  "tinggi": 46.3,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B196"
+  ]
+ },
+ {
+  "id": "M02-03",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_03.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7079558,
+  "lat": -0.9669534,
+  "dasar": 30.89,
+  "dtm_pusat": 34.63,
+  "tinggi": 46.3,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B197"
+  ]
+ },
+ {
+  "id": "M02-04",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_04.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7083825,
+  "lat": -0.9679729,
+  "dasar": 45.28,
+  "dtm_pusat": 49.1,
+  "tinggi": 46.3,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B194"
+  ]
+ },
+ {
+  "id": "M02-05",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_05.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7085778,
+  "lat": -0.9673255,
+  "dasar": 47.72,
+  "dtm_pusat": 51.67,
+  "tinggi": 46.3,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B198"
+  ]
+ },
+ {
+  "id": "M02-06",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_06.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7078619,
+  "lat": -0.9672696,
+  "dasar": 30.98,
+  "dtm_pusat": 31.15,
+  "tinggi": 3.5,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B200"
+  ]
+ },
+ {
+  "id": "M02-07",
+  "model": "M02",
+  "nama": "Hunian ASN 1 · Tower A–E",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/komplek_asn_5_07.glb",
+  "sumber": "model SketchUp \"Komplek ASN 5.glb\"",
+  "lon": 116.7077618,
+  "lat": -0.9687482,
+  "dasar": 28.53,
+  "dtm_pusat": 28.57,
+  "tinggi": 3.0,
+  "rotasi": 0.2,
+  "iou": 0.93,
+  "ganti": [
+   "B201"
+  ]
+ },
+ {
+  "id": "M03-01",
+  "model": "M03",
+  "nama": "TPST IKN",
+  "jenis": "Utilitas",
+  "file": "hasil_3d/lod2_model/tpst_ikn_01.glb",
+  "sumber": "model SketchUp \"TPST IKN.glb\"",
+  "lon": 116.7071187,
+  "lat": -0.9861511,
+  "dasar": 15.15,
+  "dtm_pusat": 20.07,
+  "tinggi": 38.0,
+  "rotasi": -1.9,
+  "iou": 0.42,
+  "ganti": [
+   "B073"
+  ]
+ },
+ {
+  "id": "M03-02",
+  "model": "M03",
+  "nama": "TPST IKN",
+  "jenis": "Utilitas",
+  "file": "hasil_3d/lod2_model/tpst_ikn_02.glb",
+  "sumber": "model SketchUp \"TPST IKN.glb\"",
+  "lon": 116.7079115,
+  "lat": -0.986576,
+  "dasar": 14.11,
+  "dtm_pusat": 16.05,
+  "tinggi": 43.0,
+  "rotasi": -1.9,
+  "iou": 0.42,
+  "ganti": [
+   "B075"
+  ]
+ },
+ {
+  "id": "M03-03",
+  "model": "M03",
+  "nama": "TPST IKN",
+  "jenis": "Utilitas",
+  "file": "hasil_3d/lod2_model/tpst_ikn_03.glb",
+  "sumber": "model SketchUp \"TPST IKN.glb\"",
+  "lon": 116.7079633,
+  "lat": -0.9854068,
+  "dasar": 27.41,
+  "dtm_pusat": 27.64,
+  "tinggi": 13.4,
+  "rotasi": -1.9,
+  "iou": 0.42,
+  "ganti": [
+   "B068"
+  ]
+ },
+ {
+  "id": "M04-01",
+  "model": "M04",
+  "nama": "Bank Indonesia",
+  "jenis": "Komersial",
+  "file": "hasil_3d/lod2_model/gedung_bi.glb",
+  "sumber": "model SketchUp \"gedung_BI.glb\"",
+  "lon": 116.7041736,
+  "lat": -0.9631045,
+  "dasar": 17.93,
+  "dtm_pusat": 25.99,
+  "tinggi": 67.8,
+  "rotasi": 5.9,
+  "iou": 0.46,
+  "ganti": [
+   "B017"
+  ]
+ },
+ {
+  "id": "M05-01",
+  "model": "M05",
+  "nama": "RS Kemenkes Nusantara",
+  "jenis": "Kesehatan",
+  "file": "hasil_3d/lod2_model/rumah_sakit_kemenkes.glb",
+  "sumber": "model SketchUp \"rumah sakit kemenkes.glb\"",
+  "lon": 116.7037249,
+  "lat": -0.9706933,
+  "dasar": 31.6,
+  "dtm_pusat": 31.89,
+  "tinggi": 38.3,
+  "rotasi": 179.7,
+  "iou": 0.89,
+  "ganti": [
+   "B179"
+  ]
+ },
+ {
+  "id": "M06-01",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_01.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7033795,
+  "lat": -0.9730514,
+  "dasar": 38.48,
+  "dtm_pusat": 39.62,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B050"
+  ]
+ },
+ {
+  "id": "M06-02",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_02.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7034536,
+  "lat": -0.9748283,
+  "dasar": 38.95,
+  "dtm_pusat": 39.07,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B049"
+  ]
+ },
+ {
+  "id": "M06-03",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_03.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7034386,
+  "lat": -0.9745147,
+  "dasar": 36.11,
+  "dtm_pusat": 39.0,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B048"
+  ]
+ },
+ {
+  "id": "M06-04",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_04.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7042113,
+  "lat": -0.9753893,
+  "dasar": 42.99,
+  "dtm_pusat": 43.14,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B146"
+  ]
+ },
+ {
+  "id": "M06-05",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_05.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7034489,
+  "lat": -0.9726878,
+  "dasar": 38.72,
+  "dtm_pusat": 41.02,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B051"
+  ]
+ },
+ {
+  "id": "M06-06",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_06.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7034826,
+  "lat": -0.9723116,
+  "dasar": 38.66,
+  "dtm_pusat": 38.89,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B052"
+  ]
+ },
+ {
+  "id": "M06-07",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_07.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7034802,
+  "lat": -0.9742296,
+  "dasar": 36.24,
+  "dtm_pusat": 36.36,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B047"
+  ]
+ },
+ {
+  "id": "M06-08",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_08.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.703414,
+  "lat": -0.9739462,
+  "dasar": 36.25,
+  "dtm_pusat": 36.35,
+  "tinggi": 23.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B046"
+  ]
+ },
+ {
+  "id": "M06-09",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_09.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7007489,
+  "lat": -0.975949,
+  "dasar": 24.98,
+  "dtm_pusat": 25.25,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B115"
+  ]
+ },
+ {
+  "id": "M06-10",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_10.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7004488,
+  "lat": -0.975859,
+  "dasar": 26.7,
+  "dtm_pusat": 26.92,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B118"
+  ]
+ },
+ {
+  "id": "M06-11",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_11.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7001841,
+  "lat": -0.9757532,
+  "dasar": 26.73,
+  "dtm_pusat": 26.92,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B113"
+  ]
+ },
+ {
+  "id": "M06-12",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_12.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.6993129,
+  "lat": -0.9761558,
+  "dasar": 24.49,
+  "dtm_pusat": 24.66,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B007"
+  ]
+ },
+ {
+  "id": "M06-13",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_13.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7000496,
+  "lat": -0.9754348,
+  "dasar": 27.3,
+  "dtm_pusat": 27.53,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B111"
+  ]
+ },
+ {
+  "id": "M06-14",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_14.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.6992062,
+  "lat": -0.9764265,
+  "dasar": 23.72,
+  "dtm_pusat": 23.95,
+  "tinggi": 24.2,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B006"
+  ]
+ },
+ {
+  "id": "M06-15",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_15.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7019041,
+  "lat": -0.9771841,
+  "dasar": 27.28,
+  "dtm_pusat": 28.87,
+  "tinggi": 24.7,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B165"
+  ]
+ },
+ {
+  "id": "M06-16",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_16.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7017645,
+  "lat": -0.9774882,
+  "dasar": 29.97,
+  "dtm_pusat": 30.59,
+  "tinggi": 24.7,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B189"
+  ]
+ },
+ {
+  "id": "M06-17",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_17.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7011174,
+  "lat": -0.9772662,
+  "dasar": 32.59,
+  "dtm_pusat": 32.69,
+  "tinggi": 22.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B013"
+  ]
+ },
+ {
+  "id": "M06-18",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_18.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7008604,
+  "lat": -0.9771545,
+  "dasar": 32.36,
+  "dtm_pusat": 32.8,
+  "tinggi": 22.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B012"
+  ]
+ },
+ {
+  "id": "M06-19",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_19.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7005983,
+  "lat": -0.9770486,
+  "dasar": 32.53,
+  "dtm_pusat": 32.75,
+  "tinggi": 22.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B014"
+  ]
+ },
+ {
+  "id": "M06-20",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_20.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7003451,
+  "lat": -0.9769231,
+  "dasar": 32.42,
+  "dtm_pusat": 32.64,
+  "tinggi": 22.4,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B015"
+  ]
+ },
+ {
+  "id": "M06-21",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_21.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029592,
+  "lat": -0.9747695,
+  "dasar": 32.77,
+  "dtm_pusat": 33.26,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B044"
+  ]
+ },
+ {
+  "id": "M06-22",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_22.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7030368,
+  "lat": -0.9750412,
+  "dasar": 36.39,
+  "dtm_pusat": 36.7,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B045"
+  ]
+ },
+ {
+  "id": "M06-23",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_23.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7030811,
+  "lat": -0.9756025,
+  "dasar": 38.72,
+  "dtm_pusat": 42.04,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B027"
+  ]
+ },
+ {
+  "id": "M06-24",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_24.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029287,
+  "lat": -0.9744843,
+  "dasar": 31.92,
+  "dtm_pusat": 32.13,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B038"
+  ]
+ },
+ {
+  "id": "M06-25",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_25.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029588,
+  "lat": -0.9741439,
+  "dasar": 31.91,
+  "dtm_pusat": 32.08,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B122"
+  ]
+ },
+ {
+  "id": "M06-26",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_26.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7030489,
+  "lat": -0.9727616,
+  "dasar": 31.88,
+  "dtm_pusat": 31.93,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B033"
+  ]
+ },
+ {
+  "id": "M06-27",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_27.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7031289,
+  "lat": -0.9722157,
+  "dasar": 31.87,
+  "dtm_pusat": 31.92,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B028"
+  ]
+ },
+ {
+  "id": "M06-28",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_28.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029513,
+  "lat": -0.9735708,
+  "dasar": 31.93,
+  "dtm_pusat": 32.08,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B036"
+  ]
+ },
+ {
+  "id": "M06-29",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_29.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7031005,
+  "lat": -0.9724896,
+  "dasar": 31.83,
+  "dtm_pusat": 31.91,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B031"
+  ]
+ },
+ {
+  "id": "M06-30",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_30.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029947,
+  "lat": -0.9730325,
+  "dasar": 31.89,
+  "dtm_pusat": 32.03,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B034"
+  ]
+ },
+ {
+  "id": "M06-31",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_31.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029568,
+  "lat": -0.9738408,
+  "dasar": 31.9,
+  "dtm_pusat": 32.06,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B037"
+  ]
+ },
+ {
+  "id": "M06-32",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_32.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7029583,
+  "lat": -0.9733035,
+  "dasar": 31.93,
+  "dtm_pusat": 31.99,
+  "tinggi": 23.5,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B035"
+  ]
+ },
+ {
+  "id": "M06-33",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_33.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7012317,
+  "lat": -0.9767921,
+  "dasar": 25.58,
+  "dtm_pusat": 25.56,
+  "tinggi": 22.6,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B008"
+  ]
+ },
+ {
+  "id": "M06-34",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_34.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7009829,
+  "lat": -0.9766407,
+  "dasar": 26.42,
+  "dtm_pusat": 26.44,
+  "tinggi": 22.6,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B009"
+  ]
+ },
+ {
+  "id": "M06-35",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_35.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7007207,
+  "lat": -0.9765385,
+  "dasar": 27.85,
+  "dtm_pusat": 27.88,
+  "tinggi": 22.6,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B010"
+  ]
+ },
+ {
+  "id": "M06-36",
+  "model": "M06",
+  "nama": "Rumah Jabatan Menteri",
+  "jenis": "Hunian",
+  "file": "hasil_3d/lod2_model/rumah_menteri_36.glb",
+  "sumber": "model SketchUp \"rumah_menteri.glb\"",
+  "lon": 116.7004662,
+  "lat": -0.9764434,
+  "dasar": 28.86,
+  "dtm_pusat": 28.86,
+  "tinggi": 22.6,
+  "rotasi": 0.0,
+  "iou": 0.81,
+  "ganti": [
+   "B011"
+  ]
+ },
+ {
+  "id": "M07-01",
+  "model": "M07",
+  "nama": "Masjid Negara",
+  "jenis": "Ibadah",
+  "file": "hasil_3d/lod2_model/masjid_ikn.glb",
+  "sumber": "model SketchUp \"masjid_ikn.glb\"",
+  "lon": 116.7204606,
+  "lat": -0.9787255,
+  "dasar": 14.0,
+  "dtm_pusat": 17.29,
+  "tinggi": 127.1,
+  "rotasi": 0.0,
+  "iou": 0.63,
+  "ganti": [
+   "B228"
+  ]
+ },
+ {
+  "id": "M08-01",
+  "model": "M08",
+  "nama": "Gereja Santo Fransiskus Xaverius",
+  "jenis": "Ibadah",
+  "file": "hasil_3d/lod2_model/gereja_ikn.glb",
+  "sumber": "model SketchUp \"gereja_ikn.glb\"",
+  "lon": 116.7190849,
+  "lat": -0.9809272,
+  "dasar": 18.08,
+  "dtm_pusat": 23.49,
+  "tinggi": 46.1,
+  "rotasi": 0.0,
+  "iou": null,
+  "ganti": [
+   "B232"
+  ]
+ }
+]

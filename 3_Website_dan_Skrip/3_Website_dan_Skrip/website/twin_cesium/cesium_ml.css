@@ -1,0 +1,54 @@
+/* Tambahan khusus versi Cesium. Tata letak & gaya utama sama persis dengan index_maplibre.html (CSS di <head>). */
+#map .cesium-viewer, #map .cesium-viewer-cesiumWidgetContainer, #map .cesium-widget, #map .cesium-widget canvas { width: 100%; height: 100%; }
+#map .cesium-viewer-bottom { left: auto; right: 16px; bottom: 40px; }
+#map .cesium-credit-logoContainer { display: none !important; }
+#map .cesium-credit-textContainer, #map .cesium-credit-lightbox-overlay { font-size: 10px; }
+#map .cesium-widget-credits { font-size: 10px; opacity: .7; }
+
+/* Kontrol navigasi = tampilan maplibregl-ctrl-group */
+.nav-ctrl { position: absolute; top: 10px; right: 10px; z-index: 16; background: #fff; border-radius: 4px;
+  box-shadow: 0 0 0 2px rgba(0,0,0,.1); display: flex; flex-direction: column; overflow: hidden; }
+.nav-ctrl button { width: 29px; height: 29px; border: none; background: #fff; cursor: pointer; padding: 0; font-size: 18px; line-height: 29px; color: #333; }
+.nav-ctrl button + button { border-top: 1px solid #ddd; }
+.nav-ctrl button:hover { background: rgba(0,0,0,.05); }
+#jarum { transform-origin: 14.5px 14.5px; }
+
+/* Panel alat (sama dengan CSS yang disuntikkan alat_peta.js di MapLibre) */
+.alat-panel-kanan { position: fixed; top: 76px; right: 16px; width: 320px; max-height: calc(100vh - 100px);
+  background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); padding: 16px; z-index: 950; overflow-y: auto; display: none; font-family: inherit; font-size: 12.5px; }
+.alat-panel-kanan.aktif { display: block; }
+.alat-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.alat-header h3 { margin: 0; font-size: 16px; font-weight: 700; color: #1f2937; }
+.alat-tutup { border: none; background: #f3f4f6; border-radius: 8px; width: 28px; height: 28px; cursor: pointer; }
+.alat-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.alat-kartu { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; }
+.alat-lbl { font-size: 12px; color: #64748b; }
+.alat-angka { font-size: 22px; font-weight: 700; color: #0f172a; margin: 4px 0; }
+.alat-angka small { font-size: 11px; font-weight: 500; color: #64748b; }
+.alat-badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+.alat-ket { font-size: 12px; color: #6b7280; line-height: 1.45; margin-bottom: 6px; }
+.alat-btn { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid #d1d5db; background: #fff; font-weight: 600; cursor: pointer; margin-top: 8px; }
+.alat-btn.utama { background: #166534; color: #fff; border-color: #166534; }
+.alat-chip-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.alat-chip { padding: 5px 10px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; font-size: 12px; cursor: pointer; }
+.alat-chip.aktif { background: #166534; color: #fff; border-color: #166534; }
+.alat-chip:disabled { opacity: .4; cursor: not-allowed; }
+.swipe-garis { position: fixed; top: 0; bottom: 0; width: 3px; background: #fff; box-shadow: 0 0 10px rgba(0,0,0,0.4); z-index: 900; pointer-events: none; display: none; }
+.swipe-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 36px; height: 36px; border-radius: 50%; background: #fff;
+  border: 2px solid #166534; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #166534; pointer-events: auto; cursor: ew-resize;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); touch-action: none; }
+.timeline-bar { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%); background: #fff; padding: 10px 18px; border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.14); display: none; align-items: center; gap: 14px; z-index: 940; min-width: 380px; }
+.timeline-bar.aktif { display: flex; }
+.tl-play { border: none; background: #166534; color: #fff; width: 32px; height: 32px; border-radius: 50%; cursor: pointer; }
+.tl-lbl { font-size: 12px; font-weight: 700; color: #1f2937; font-variant-numeric: tabular-nums; }
+.sw-grafik { display: flex; align-items: flex-end; gap: 2px; height: 64px; padding: 4px 0 6px; border-bottom: 1px solid #e5e7eb; margin-bottom: 6px; }
+.sw-bar { flex: 1; background: #9cc3e0; border-radius: 2px 2px 0 0; cursor: pointer; }
+.sw-bar.aktif { background: #1f6fb4; }
+
+/* Legenda: baris turunan (jalan & perkerasan) */
+#legend div.sub { padding-left: 14px; font-size: 11px; color: var(--abu); }
+#legend div.sub span { width: 9px; height: 9px; }
+
+.small { font-size: 11px; color: var(--abu); }
+:root { --redup: #6b7280; --aksen: #1b5e3a; --aksenMuda: #e8f3ed; }
