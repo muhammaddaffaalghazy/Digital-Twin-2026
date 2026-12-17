@@ -1,0 +1,22 @@
+{
+ "encoding": "terrarium",
+ "tileSize": 256,
+ "minzoom": 10,
+ "maxzoom": 18,
+ "bounds": [
+  116.677964,
+  -1.006058,
+  116.740432,
+  -0.939164
+ ],
+ "sumber": "dtm_32bit(float).tif",
+ "resolusi_dtm_m": 0.5310325884542927,
+ "latar": "aws",
+ "pad_zmax": 16,
+ "bounds_aoi": [
+  116.694585,
+  -0.989439,
+  116.72381,
+  -0.955783
+ ]
+}
