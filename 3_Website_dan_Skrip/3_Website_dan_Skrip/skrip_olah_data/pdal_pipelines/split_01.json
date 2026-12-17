@@ -1,0 +1,25 @@
+{
+    "pipeline":  [
+                     {
+                         "filename":  "D:/Kuliah/Semester 5/Digital Twin/Data Finpro/KIPP IKN_CROP_AOI_RESAMPLE 25CM-001_no noise.laz",
+                         "type":  "readers.las"
+                     },
+                     {
+                         "dimensions":  "Z,Classification,Intensity,ReturnNumber,NumberOfReturns,Red,Green,Blue",
+                         "enumerate":  "Classification",
+                         "type":  "filters.stats"
+                     },
+                     {
+                         "expression":  "X \u003e= 466169 \u0026\u0026 X \u003c 467169 \u0026\u0026 Y \u003e= 9890784 \u0026\u0026 Y \u003c 9891784",
+                         "type":  "filters.expression"
+                     },
+                     {
+                         "minor_version":  4,
+                         "forward":  "all",
+                         "type":  "writers.las",
+                         "filename":  "D:/Kuliah/Semester 5/Digital Twin/Data Finpro/hasil_claude/_tmp_raw/raw_01.laz",
+                         "compression":  "true",
+                         "extra_dims":  "all"
+                     }
+                 ]
+}

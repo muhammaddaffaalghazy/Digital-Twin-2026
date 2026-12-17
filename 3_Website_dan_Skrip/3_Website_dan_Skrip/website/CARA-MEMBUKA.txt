@@ -1,0 +1,25 @@
+DIGITAL TWIN KIPP IKN - CARA MEMBUKA
+====================================
+
+Yang dibutuhkan
+- Windows, koneksi internet (Cesium, MapLibre, three.js, peta dasar, dan data sensor diambil online).
+- Python. Salah satu: Anaconda, Miniconda, atau Python dari python.org.
+  Kalau install dari python.org, centang "Add python.exe to PATH" saat instalasi.
+
+Langkah
+1. Ekstrak ZIP ke folder mana saja (jangan dibuka langsung dari dalam ZIP).
+2. Klik dua kali  buka_digital_twin.bat
+3. Browser akan terbuka sendiri ke  http://localhost:8002/index_digital_twin.html
+4. JANGAN tutup jendela hitam selama web dipakai. Tutup jendela itu kalau sudah selesai.
+
+Kalau browser tidak terbuka sendiri, buka manual alamat di langkah 3.
+Kalau muncul "Python tidak ketemu otomatis", buka Anaconda Prompt, lalu ketik:
+   cd /d "<folder hasil ekstrak>"
+   python server_kipp.py 8002
+lalu buka alamat di langkah 3.
+
+Catatan
+- File HTML tidak bisa dibuka dengan klik dua kali langsung, karena browser
+  memblokir pemuatan data dari file:// . Harus lewat server lokal (langkah 2).
+- Setelah ada pembaruan file, tekan Ctrl+F5 di browser.
+- Tab Peta = MapLibre 3D, tab Twin = CesiumJS 3D.

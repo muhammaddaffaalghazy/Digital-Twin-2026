@@ -1,0 +1,20 @@
+{
+    "pipeline":  [
+                     {
+                         "filename":  "D:/Kuliah/Semester 5/Digital Twin/Data Finpro/hasil_claude/pc_thin_tile_05.laz",
+                         "type":  "readers.las"
+                     },
+                     {
+                         "expression":  "Y \u003c 9892284",
+                         "type":  "filters.expression"
+                     },
+                     {
+                         "filename":  "D:/Kuliah/Semester 5/Digital Twin/Data Finpro/hasil_claude/pc_thin_tile_05a.laz",
+                         "forward":  "all",
+                         "minor_version":  4,
+                         "type":  "writers.las",
+                         "compression":  "true",
+                         "extra_dims":  "all"
+                     }
+                 ]
+}

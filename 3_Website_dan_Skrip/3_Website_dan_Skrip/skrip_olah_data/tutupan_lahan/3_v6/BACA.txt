@@ -1,0 +1,13 @@
+Tutupan lahan KIPP v6 (13 Des 2026), revisi dari v5
+Kode: 1 Vegetasi, 2 Tubuh air, 3 Lahan terbuka, 4 Lahan terbangun (bangunan), 5 Jalan OSM (bagian dari lahan terbangun)
+Luas (ha): Vegetasi 255,6 | Air 7,9 | Terbuka 213,1 | Terbangun 93,8 (bangunan 39,9 + jalan 53,9)
+
+Perubahan dari v5:
+- Jalan MURNI dari OpenStreetMap (garis jalan di-buffer selebar badan jalan, osm_jalan.py). Jalan hasil deteksi ortho dibuang.
+- Perkerasan non-jalan (plaza, parkir, halaman, lahan konstruksi) dipindah ke LAHAN TERBUKA.
+- Lahan terbangun = footprint bangunan (OSM + LOD1 terbaru) + kandidat bangunan kompak dari v5, ditambah jalan OSM.
+Urutan: python tutupan_v6.py k5.npy jalan_osm_32750.geojson bangunan_32750.geojson k6.npy ; python vektor6.py k6.npy tutupan_lahan_v6.geojson ;
+        python buat_tile_tutupan.py --geojson tutupan_lahan_v6.geojson --out tutupan_tiles --aoi aoi.geojson --luas luas6.json
+Atribusi WAJIB: Data jalan (c) OpenStreetMap contributors, lisensi ODbL
+Catatan: klasifikasi berbasis aturan, BELUM diuji akurasinya (perlu titik sampel + confusion matrix).
+Lebar jalan OSM sebagian besar perkiraan per tipe jalan (tag width/lanes jarang diisi).

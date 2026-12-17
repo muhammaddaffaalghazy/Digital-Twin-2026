@@ -1,0 +1,17 @@
+Tutupan lahan KIPP v5 (grid 1 m, EPSG:32750)
+Kode: 1 Vegetasi, 2 Tubuh air, 3 Lahan terbuka, 4 Lahan terbangun (bangunan/plaza/halaman), 5 Jalan (bagian dari lahan terbangun)
+Luas (ha): Vegetasi 255,9 | Air 7,9 | Terbuka 131,3 | Terbangun 175,1 (termasuk jalan 95,2)
+
+Perubahan dari v4: kelas jalan diambil dari OpenStreetMap.
+- Data jalan OSM diunduh lewat Overpass API (via QGIS) -> hasil_claude\osm_jalan_kipp.json
+- osm_jalan.py: garis jalan di-buffer selebar badan jalan (tag width/lanes; jika kosong pakai lebar standar per tipe jalan, ini perkiraan)
+- footway/path/pedestrian/cycleway dari OSM hanya dihitung jalan bila di ortho memang perkerasan
+- jalan hasil deteksi ortho (v4) yang tidak ada di OSM tetap dipertahankan sebagai jalan
+- Input dasar: stack.py membaca ortho_25cm.tif, nDSM, kedalaman cekungan, DTM 2 m, dan klasifikasi awal
+  di hasil_claude\tutupan_lahan (JANGAN dihapus, v5 dibangun di atasnya). stack.py -> stack.npz
+- Revisi 11 Des: air_v5.py membuang tubuh air kecil (< 1000 m2) kecuali bertampalan dengan poligon air OSM
+  (hasil_claude\osm_air_kipp.json) atau berada di cekungan dalam (> 1,5 m) dengan luas >= 400 m2.
+- Urutan: python stack.py ; python osm_jalan.py osm_jalan_kipp.json jalan_osm_32750.geojson ; python v5.py 10 0.10 0.06 10 3 12 k5.npy 16 ; python air_v5.py k5.npy osm_air_kipp.json k5.npy ; python vektor.py k5.npy tutupan_lahan_v5.geojson ; python buat_tile_tutupan.py ...
+
+Atribusi WAJIB: Data jalan (c) OpenStreetMap contributors, lisensi ODbL (openstreetmap.org/copyright)
+Catatan: klasifikasi berbasis aturan, BELUM diuji akurasinya (perlu titik sampel + confusion matrix).

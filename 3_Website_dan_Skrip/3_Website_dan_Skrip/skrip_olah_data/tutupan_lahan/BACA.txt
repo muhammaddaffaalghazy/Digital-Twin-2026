@@ -1,0 +1,8 @@
+Skrip tutupan lahan KIPP (grid 1 m, EPSG:32750) - urutan versi
+1_awal : tutupan_lahan.py -> klasifikasi awal (v1-v4). Hasilnya di hasil_claude\tutupan_lahan, JANGAN dihapus (dibaca stack.py).
+2_v5   : stack.py -> stack.npz ; osm_jalan.py -> jalan_osm_32750.geojson ; v5.py -> k5.npy ; air_v5.py ; vektor.py ; buat_tile_tutupan.py
+3_v6   : tutupan_v6.py (butuh stack.npz + k5.npy dari 2_v5) -> k6.npy ; vektor6.py -> tutupan_lahan_v6.geojson ;
+         lalu buat_tile_tutupan.py (ada di 2_v5) -> tutupan_tiles untuk web (versi yang dipakai web = v6)
+Catatan: skrip\banjir\banjir.py memakai tutupan v5 untuk koefisien limpasan.
+Detail tiap versi ada di BACA.txt / CARA-PAKAI di subfoldernya.
+Atribusi WAJIB: Data jalan (c) OpenStreetMap contributors, lisensi ODbL.
