@@ -211,6 +211,20 @@
   AK.kategoriAqi = kategoriAqi;
   const jamWita = d => new Date(d.getTime() + 8 * 3600e3).toISOString().slice(11, 16).replace(':', '.');
 
+  // FIRMS: lewat server lokal (/api/firms, server_kipp.py). Kalau tidak ada (mis. GitHub Pages),
+  // baca ../firms_kipp.json yang diperbarui GitHub Actions tiap 3 jam (ambil_firms.py).
+  async function ambilFirms(hari, lat, lon) {
+    try {
+      const r = await fetch(`/api/firms?hari=${hari}&lat=${lat}&lon=${lon}&radius=${RADIUS_PANAS_KM}`);
+      if (r.ok && (r.headers.get('content-type') || '').includes('json')) return await r.json();
+    } catch (e) { /* lanjut ke file statis */ }
+    const r = await fetch('../firms_kipp.json?t=' + Math.floor(Date.now() / 600e3));
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const s = await r.json(), p = s.periode && s.periode[String(hari)];
+    if (!p) throw new Error('periode ' + hari + ' hari tidak ada');
+    return { ...p, diperbarui: s.diperbarui };
+  }
+
   async function muatSensor(hari) {
     const { lat, lon } = CONFIG.pusat;
     const j = u => fetch(u).then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)));
@@ -221,7 +235,7 @@
       j(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10&hourly=pm2_5&past_days=1&forecast_days=1&timezone=Asia%2FMakassar`),
       key ? j(`https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&lang=id&appid=${key}`) : Promise.reject(new Error('API key kosong')),
       j(`https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=${lat}&longitude=${lon}&maxradiuskm=${RADIUS_GEMPA_KM}&minmagnitude=2&starttime=${mulai}&orderby=time`),
-      j(`/api/firms?hari=${hari}&lat=${lat}&lon=${lon}&radius=${RADIUS_PANAS_KM}`)
+      ambilFirms(hari, lat, lon)
     ]);
     const v = x => x.status === 'fulfilled' ? x.value : null, e = x => x.status === 'rejected' ? x.reason.message : null;
     const c = (v(cu) || {}).current || {}, a = v(aq) || {}, o = v(ow), g = (v(gp) || {}).features || [], f = (v(fr) || {}).titik || [];

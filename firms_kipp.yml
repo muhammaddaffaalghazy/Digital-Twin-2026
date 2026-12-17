@@ -1,0 +1,53 @@
+# Memperbarui data titik panas NASA FIRMS untuk web Digital Twin KIPP di GitHub Pages.
+# Jalan otomatis tiap 3 jam (waktu UTC) dan bisa dijalankan manual dari tab Actions.
+name: Perbarui FIRMS KIPP
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: firms-kipp
+  cancel-in-progress: false
+
+jobs:
+  ambil:
+    runs-on: ubuntu-latest
+    env:
+      WEB: Digital Twin KIPP IKN/Website_dan_Skrip/website
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ambil data FIRMS
+        run: python "$WEB/ambil_firms.py"
+
+      - name: Commit kalau ada data baru
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$WEB/firms_kipp.json"
+          if git diff --cached --quiet; then
+            echo "berubah=tidak" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Perbarui data FIRMS"
+            git push
+            echo "berubah=ya" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Push dari GITHUB_TOKEN kadang tidak memicu build Pages, jadi build diminta langsung.
+      - name: Minta build GitHub Pages
+        if: steps.commit.outputs.berubah == 'ya'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
